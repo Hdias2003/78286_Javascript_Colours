@@ -1,0 +1,46 @@
+/* Remove default browser spacing */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+}
+
+/* Make the section cover the full screen */
+#main-section {
+    width: 100vw;
+    height: 100vh; /* 100% of the Viewport Height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertical center */
+    align-items: center;     /* Horizontal center */
+    transition: background-color 0.3s ease;
+}
+
+/* Styling for the hex display box */
+.display-container {
+    background-color: #000;
+    color: #fff;
+    padding: 20px 40px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+#hex-code {
+    color: #44ff44; 
+}
+
+/* Styling for the button */
+#color-btn {
+    background-color: #0000ff;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 50px; /* Rounded pill shape from your screenshot */
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
